@@ -1,0 +1,79 @@
+﻿namespace SLMPortalAPI.Models
+{
+    //[Keyless]
+    public class User
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string FirstName { get; set; }
+        //public string Pnr { get; set; }
+        //public byte Vip { get; set; }
+        //public byte Ext { get; set; }
+        public DateTime ValidFrom { get; set; }
+        public DateTime ValidUntil { get; set; }
+        //public string Street { get; set; }
+        //public string City { get; set; }
+        //public string PostalCode { get; set; }
+        //public string PostOffice { get; set; }
+        //public string Pc_PostOffice { get; set; }
+        //public string Location { get; set; }
+        //public string Country { get; set; }
+        //public string Room { get; set; }
+        //public string Comment { get; set; }
+        //public string Title { get; set; }
+        //public string F { get; set; }
+        //public int IsController { get; set; }
+        //public int IsProjectManager { get; set; }
+        //public string Level1_Name { get; set; }
+        //public string Level2_Name { get; set; }
+        //public string Level3_Name { get; set; }
+        //public string Level4_Name { get; set; }
+        //public string Level5_Name { get; set; }
+        //public string Manager { get; set; }
+        //public int Manager_Id { get; set; }
+        //public string Path { get; set; }
+        //public string Cclocation { get; set; }
+        //public int Company_Id { get; set; }
+        //public string Company_Nr { get; set; }
+        //public int CC_Id { get; set; }
+        //public string Ccdescription { get; set; }
+        //public string Cc { get; set; }
+        //public string Source { get; set; }
+        //public string Source_Id { get; set; }
+        //public int Level1_Id { get; set; }
+        //public int Level2_Id { get; set; }
+        //public int Level3_Id { get; set; }
+        //public int Level4_Id { get; set; }
+        //public int Level5_Id { get; set; }
+        //public int Location_Id { get; set; }
+        //public string Tel { get; set; }
+        //public string TelExt { get; set; }
+        //public string Fax { get; set; }
+        //public string Mobile { get; set; }
+        public string EMail { get; set; }
+        //public string Mainphone { get; set; }
+        //public string Mainfax { get; set; }
+        //public string Mainmail { get; set; }
+        //public string Mainwebsite { get; set; }
+        //public byte Sex { get; set; }
+        //public string Function { get; set; }
+        //public string EMailNotifications { get; set; }
+        //public string NameFirstname { get; set; }
+        //public string Ccnumber { get; set; }
+        //public string Ccstreet { get; set; }
+        //public string Cccity { get; set; }
+        //public string CcpostalCode { get; set; }
+        //public bool Flags_UpdateOu { get; set; }
+        //public bool Flags_UpdateValidUntil { get; set; }
+        //public DateTime UserModfiedAt { get; set; }
+        //public string UserModifiedBy { get; set; }
+        //public int Le_Id { get; set; }
+        //public string Le { get; set; }
+        //public string Bucode { get; set; }
+        //public string Bdcode { get; set; }
+        //public string Abcid { get; set; }
+        //public string Bd { get; set; }
+        public string Sid { get; set; }
+        public string Account { get; set; }
+    }
+}
